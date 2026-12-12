@@ -1,0 +1,14 @@
+<section class="stats-strip">
+  <div class="container stats-strip__grid">
+    @for (stat of stats; track stat.key) {
+      <div class="stats-strip__item">
+        <strong
+          class="stats-strip__number"
+          [appCountUp]="stat.value"
+          [suffix]="stat.suffix"
+        >{{ stat.value }}{{ stat.suffix }}</strong>
+        <span class="stats-strip__label">{{ 'stats.' + stat.key | translate }}</span>
+      </div>
+    }
+  </div>
+</section>

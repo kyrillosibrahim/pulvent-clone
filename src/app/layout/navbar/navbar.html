@@ -1,0 +1,120 @@
+<header
+  class="nav"
+  [class.nav--scrolled]="scrolled()"
+  [class.nav--open]="menuOpen()"
+  (pointerleave)="closeMega()"
+>
+  <div class="container nav__inner">
+    <nav
+      class="nav__links"
+      [class.is-open]="menuOpen()"
+      [attr.aria-label]="'nav.primaryLabel' | translate"
+    >
+      @for (link of links(); track link.key) {
+        @if (link.mega) {
+          <div
+            class="nav__item"
+            routerLinkActive="is-active"
+            [routerLinkActiveOptions]="{ exact: link.exact }"
+            (pointerenter)="openMega()"
+          >
+            <a class="nav__link" [routerLink]="link.path" (focus)="openMega()">
+              <app-icon [name]="link.icon" [size]="18" />
+              <span>{{ link.key | translate }}</span>
+            </a>
+            <button
+              class="nav__caret"
+              type="button"
+              [class.is-open]="megaOpen()"
+              [attr.aria-expanded]="megaOpen()"
+              [attr.aria-label]="'nav.mega.toggleLabel' | translate"
+              aria-controls="services-mega"
+              (click)="toggleMega()"
+            >
+              <app-icon name="chevron" [size]="16" />
+            </button>
+          </div>
+
+          <ul class="nav__mobile-mega">
+            @for (megaLink of megaLinks; track megaLink.key) {
+              <li>
+                <a class="nav__mobile-mega-link" [routerLink]="megaLink.path(lang())">
+                  {{ 'nav.mega.links.' + megaLink.key | translate }}
+                </a>
+              </li>
+            }
+          </ul>
+        } @else {
+          <a
+            class="nav__link"
+            [routerLink]="link.path"
+            routerLinkActive="is-active"
+            [routerLinkActiveOptions]="{ exact: link.exact }"
+          >
+            <app-icon [name]="link.icon" [size]="18" />
+            <span>{{ link.key | translate }}</span>
+          </a>
+        }
+      }
+
+      <div class="nav__mobile-actions">
+        <a class="btn nav__mobile-cta" [routerLink]="contactLink()">
+          {{ 'nav.cta' | translate }}
+        </a>
+      </div>
+    </nav>
+
+    <div class="nav__actions">
+      <a class="btn nav__cta" [routerLink]="contactLink()">{{ 'nav.cta' | translate }}</a>
+      <button
+        class="nav__burger"
+        type="button"
+        (click)="toggleMenu()"
+        [attr.aria-expanded]="menuOpen()"
+        [attr.aria-label]="'nav.menuToggleLabel' | translate"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div
+    id="services-mega"
+    class="nav__mega"
+    role="region"
+    [hidden]="!megaOpen()"
+    [attr.aria-label]="'nav.mega.title' | translate"
+  >
+    <div class="container nav__mega-inner">
+      <div class="nav__mega-col">
+        <p class="nav__mega-heading">{{ 'nav.mega.heading' | translate }}</p>
+        <p class="nav__mega-lead">{{ 'nav.mega.lead' | translate }}</p>
+        <a class="btn nav__mega-outline" [routerLink]="servicesLink()">
+          {{ 'nav.mega.cta' | translate }}
+        </a>
+      </div>
+
+      <div class="nav__mega-col">
+        <ul class="nav__mega-list">
+          @for (megaLink of megaLinks; track megaLink.key) {
+            <li>
+              <a class="nav__mega-link" [routerLink]="megaLink.path(lang())">
+                <span class="nav__mega-index" dir="ltr">{{ $index + 1 | number: '2.0-0' }}</span>
+                <span>{{ 'nav.mega.links.' + megaLink.key | translate }}</span>
+              </a>
+            </li>
+          }
+        </ul>
+      </div>
+
+      <div class="nav__mega-col nav__mega-feature">
+        <div class="nav__mega-feature-content">
+          <p class="nav__mega-feature-title">{{ 'nav.mega.featureTitle' | translate }}</p>
+          <a class="btn nav__mega-feature-cta" [routerLink]="projectsLink()">
+            {{ 'nav.mega.featureCta' | translate }}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

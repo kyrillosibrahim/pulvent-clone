@@ -1,0 +1,91 @@
+<section class="section section--soft solutions">
+  <div class="container">
+    @if (showHeader()) {
+      <div class="section-head section-head--center">
+        <span class="eyebrow">{{ 'solutions.badge' | translate }}</span>
+        <h2 class="section-title">
+          {{ 'solutions.title' | translate }}
+          <span class="text-accent">{{ 'solutions.titleAccent' | translate }}</span>
+        </h2>
+        <p class="section-lead">{{ 'solutions.lead' | translate }}</p>
+      </div>
+    }
+
+    <div class="solutions__tabs" role="tablist" [attr.aria-label]="'solutions.lead' | translate">
+      @for (s of items; track s.key; let i = $index) {
+        <button
+          #tab
+          type="button"
+          class="solutions__tab"
+          [class.is-active]="selected() === i"
+          role="tab"
+          [id]="'solution-tab-' + s.key"
+          [attr.aria-selected]="selected() === i"
+          [attr.aria-controls]="'solution-panel-' + s.key"
+          [attr.tabindex]="selected() === i ? 0 : -1"
+          (click)="select(i)"
+          (keydown)="onKeydown($event, i)"
+        >
+          <app-icon [name]="s.icon" [size]="24" />
+          <span>{{ 'solutions.items.' + s.key + '.tab' | translate }}</span>
+        </button>
+      }
+    </div>
+
+    @for (s of items; track s.key; let i = $index) {
+      <!-- every panel stays in the DOM so the prerendered HTML carries all three -->
+      <article
+        class="card solutions__item"
+        role="tabpanel"
+        [id]="'solution-panel-' + s.key"
+        [attr.aria-labelledby]="'solution-tab-' + s.key"
+        [hidden]="selected() !== i"
+        [appReveal]="0"
+      >
+        <div class="solutions__media">
+          <img
+            [src]="s.image"
+            [alt]="'solutions.items.' + s.key + '.title' | translate"
+            width="1600"
+            height="1067"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <div class="solutions__body">
+          <h3 class="solutions__title">{{ 'solutions.items.' + s.key + '.title' | translate }}</h3>
+          <p class="solutions__lead">{{ 'solutions.items.' + s.key + '.lead' | translate }}</p>
+
+          <p class="solutions__label">{{ 'solutions.offersLabel' | translate }}</p>
+          <ul class="solutions__chips">
+            @for (c of s.chips; track c) {
+              <li>{{ 'solutions.items.' + s.key + '.chips.' + c | translate }}</li>
+            }
+          </ul>
+
+          <p class="solutions__label solutions__label--plain">
+            {{ 'solutions.deliverLabel' | translate }}
+          </p>
+          <ul class="solutions__points">
+            @for (p of s.points; track p) {
+              <li>
+                <span class="solutions__check"><app-icon name="check" [size]="14" /></span>
+                {{ 'solutions.items.' + s.key + '.points.' + p | translate }}
+              </li>
+            }
+          </ul>
+
+          <div class="solutions__actions">
+            <a class="btn btn--primary" [routerLink]="contactLink()">
+              {{ 'solutions.start' | translate }}
+            </a>
+            <a class="btn btn--ghost" [href]="whatsapp" target="_blank" rel="noopener">
+              {{ 'solutions.contact' | translate }}
+            </a>
+          </div>
+        </div>
+      </article>
+    }
+  </div>
+</section>

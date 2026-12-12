@@ -1,0 +1,33 @@
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(56px, 8vw, 100px) clamp(40px, 5vw, 64px);
+  background: var(--c-ink) url('/breadcrumb.webp') center / cover no-repeat;
+  border-bottom: 1px solid var(--c-border);
+}
+/* Scrim over the banner photo: it carries bright bokeh, so the text needs its own
+   contrast floor rather than relying on wherever the image happens to crop. */
+.page-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10,10,10,.60) 0%, rgba(10,10,10,.46) 100%);
+  pointer-events: none;
+}
+.page-hero__inner { position: relative; z-index: 1; }
+.page-hero .eyebrow {
+  color: #fff;
+  background: rgba(255, 255, 255, .18);
+  border: 1px solid rgba(255, 255, 255, .3);
+}
+.page-hero__title {
+  font-size: clamp(28px, 3.6vw, 42px);
+  margin-block: 16px 14px;
+  max-width: 20ch;
+  color: #fff;
+}
+.page-hero__lead {
+  font-size: clamp(15px, 1.3vw, 18px);
+  color: rgba(255, 255, 255, .82);
+  max-width: 60ch;
+}

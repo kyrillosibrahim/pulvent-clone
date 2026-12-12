@@ -1,0 +1,76 @@
+<section class="section contact">
+  <div class="container contact__grid">
+    <div class="contact__intro">
+      <span class="eyebrow">{{ 'contact.badge' | translate }}</span>
+      <h2 class="section-title">{{ 'contact.title' | translate }}</h2>
+      <p class="section-lead">{{ 'contact.lead' | translate }}</p>
+
+      <div class="contact__actions">
+        <a class="btn btn--dark" [href]="contact.whatsapp" target="_blank" rel="noopener">
+          {{ 'contact.whatsapp' | translate }}
+        </a>
+      </div>
+
+      <ul class="contact__details">
+        <li>
+          <span class="contact__detail-label">{{ 'contact.addressLabel' | translate }}</span>
+          <span class="contact__detail-value">{{ 'contact.address' | translate }}</span>
+        </li>
+        <li>
+          <span class="contact__detail-label">{{ 'contact.emailLabel' | translate }}</span>
+          <a class="contact__detail-value" [href]="'mailto:' + contact.email">{{ contact.email }}</a>
+        </li>
+        <li>
+          <span class="contact__detail-label">{{ 'contact.phoneLabel' | translate }}</span>
+          <a class="contact__detail-value" [href]="'tel:' + contact.phoneRaw" dir="ltr">{{ contact.phone }}</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card contact__card">
+      @if (submitted()) {
+        <div class="contact__success">
+          <span class="contact__success-icon">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          </span>
+          <p>{{ 'contact.form.success' | translate }}</p>
+          <button type="button" class="btn btn--ghost" (click)="submitted.set(false)">{{ 'contact.badge' | translate }}</button>
+        </div>
+      } @else {
+        <form class="contact__form" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+          <input class="contact__botcheck" type="text" formControlName="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <label class="field">
+            <span class="field__label">{{ 'contact.form.name' | translate }}</span>
+            <input class="field__input" type="text" formControlName="name" [class.is-invalid]="invalid('name')" autocomplete="name" />
+            @if (invalid('name')) { <span class="field__error">{{ 'contact.form.required' | translate }}</span> }
+          </label>
+
+          <div class="field-row">
+            <label class="field">
+              <span class="field__label">{{ 'contact.form.phone' | translate }}</span>
+              <input class="field__input" type="tel" formControlName="phone" autocomplete="tel" dir="ltr" />
+            </label>
+            <label class="field">
+              <span class="field__label">{{ 'contact.form.email' | translate }}</span>
+              <input class="field__input" type="email" formControlName="email" [class.is-invalid]="invalid('email')" autocomplete="email" dir="ltr" />
+              @if (invalid('email')) { <span class="field__error">{{ 'contact.form.invalidEmail' | translate }}</span> }
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="field__label">{{ 'contact.form.message' | translate }}</span>
+            <textarea class="field__input" rows="4" formControlName="message" [class.is-invalid]="invalid('message')"></textarea>
+            @if (invalid('message')) { <span class="field__error">{{ 'contact.form.required' | translate }}</span> }
+          </label>
+
+          @if (error()) { <p class="contact__form-error" role="alert">{{ 'contact.form.error' | translate }}</p> }
+
+          <button type="submit" class="btn btn--primary btn--block" [disabled]="submitting()">
+            {{ (submitting() ? 'contact.form.sending' : 'contact.form.send') | translate }}
+          </button>
+        </form>
+      }
+    </div>
+  </div>
+</section>

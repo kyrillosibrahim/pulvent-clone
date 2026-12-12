@@ -1,0 +1,49 @@
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <app-logo [light]="true" />
+      <p class="footer__tagline">{{ 'footer.tagline' | translate }}</p>
+      <div class="footer__social">
+        @for (s of socials; track s.label) {
+          <a class="footer__social-link" [href]="s.url" target="_blank" rel="noopener" [attr.aria-label]="s.label">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path [attr.d]="s.path" />
+            </svg>
+          </a>
+        }
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__title">{{ 'footer.servicesTitle' | translate }}</h4>
+      <ul>
+        @for (s of services; track s.key) {
+          <li><a [routerLink]="servicesLink()">{{ 'services.' + s.key + '.title' | translate }}</a></li>
+        }
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__title">{{ 'footer.companyTitle' | translate }}</h4>
+      <ul>
+        @for (p of pages(); track p.key) {
+          <li><a [routerLink]="p.path">{{ p.key | translate }}</a></li>
+        }
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__title">{{ 'footer.contactTitle' | translate }}</h4>
+      <ul class="footer__contact">
+        <li>{{ 'contact.address' | translate }}</li>
+        <li><a [href]="'mailto:' + contact.email">{{ contact.email }}</a></li>
+        <li><a [href]="'tel:' + contact.phoneRaw" dir="ltr">{{ contact.phone }}</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer__bar">
+    <span>© {{ year }} {{ 'brand' | translate }}. {{ 'footer.rights' | translate }}</span>
+    <span class="footer__made">{{ 'footer.made' | translate }}</span>
+  </div>
+</footer>

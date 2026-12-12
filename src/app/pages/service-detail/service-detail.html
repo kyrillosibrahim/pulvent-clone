@@ -1,0 +1,175 @@
+@if (page(); as page) {
+  <div class="sd__hero">
+    <app-page-hero
+      [eyebrow]="base() + '.title'"
+      [title]="base() + '.title'"
+      [lead]="base() + '.lead'"
+    />
+    <span class="sd__hero-icon" aria-hidden="true">
+      <app-icon [name]="page.icon" [size]="16" />
+    </span>
+  </div>
+
+  <div class="sd__hero-actions">
+    <div class="container sd__hero-actions-inner">
+      <a class="btn btn--ghost sd__whatsapp" [href]="whatsapp" target="_blank" rel="noopener">
+        <app-icon name="whatsapp" [size]="20" [solid]="true" />
+        {{ base() + '.whatsapp' | translate }}
+      </a>
+    </div>
+  </div>
+
+  @for (section of page.sections; track section.key; let sectionIndex = $index) {
+    <section class="section sd__section" [class.sd__section--soft]="sectionIndex % 2 === 0">
+      <div class="container">
+        @switch (section.kind) {
+          @case ('text') {
+            <div class="sd__section-head">
+              <h2 class="section-title">
+                {{ base() + '.sections.' + section.key + '.title' | translate }}
+              </h2>
+            </div>
+            <div class="sd__prose">
+              @for (paragraphKey of section.items; track paragraphKey) {
+                <p>{{ base() + '.sections.' + section.key + '.' + paragraphKey | translate }}</p>
+              }
+            </div>
+          }
+
+          @case ('cards') {
+            <div class="sd__section-head">
+              <h2 class="section-title">
+                {{ base() + '.sections.' + section.key + '.title' | translate }}
+              </h2>
+              @if (section.lead) {
+                <p class="section-lead">
+                  {{ base() + '.sections.' + section.key + '.lead' | translate }}
+                </p>
+              }
+            </div>
+            <div class="sd__cards">
+              @for (cardKey of section.items; track cardKey) {
+                <article class="sd-card">
+                  @if (section.icons; as icons) {
+                    <span class="sd-card__icon">
+                      <app-icon [name]="icons[$index]" [size]="26" />
+                    </span>
+                  }
+                  <h3 class="sd-card__title">
+                    {{ base() + '.sections.' + section.key + '.' + cardKey + '.title' | translate }}
+                  </h3>
+                  <p class="sd-card__desc">
+                    {{ base() + '.sections.' + section.key + '.' + cardKey + '.desc' | translate }}
+                  </p>
+                </article>
+              }
+            </div>
+          }
+
+          @case ('chips') {
+            <div class="sd__section-head">
+              <h2 class="section-title">
+                {{ base() + '.sections.' + section.key + '.title' | translate }}
+              </h2>
+              @if (section.lead) {
+                <p class="section-lead">
+                  {{ base() + '.sections.' + section.key + '.lead' | translate }}
+                </p>
+              }
+            </div>
+            <div class="sd__chips">
+              @for (chipKey of section.items; track chipKey) {
+                <span class="sd-chip">
+                  {{ base() + '.sections.' + section.key + '.' + chipKey | translate }}
+                </span>
+              }
+            </div>
+          }
+
+          @case ('steps') {
+            <div class="sd__section-head">
+              <h2 class="section-title">
+                {{ base() + '.sections.' + section.key + '.title' | translate }}
+              </h2>
+            </div>
+            <ol class="sd__steps">
+              @for (stepKey of section.items; track stepKey) {
+                <li class="sd-step">
+                  <span class="sd-step__index" dir="ltr">
+                    {{ $index + 1 | number: '2.0-0' }}
+                  </span>
+                  <div class="sd-step__body">
+                    <h3 class="sd-step__title">
+                      {{ base() + '.sections.' + section.key + '.' + stepKey + '.title' | translate }}
+                    </h3>
+                    <p class="sd-step__desc">
+                      {{ base() + '.sections.' + section.key + '.' + stepKey + '.desc' | translate }}
+                    </p>
+                  </div>
+                </li>
+              }
+            </ol>
+          }
+
+          @case ('faq') {
+            <div class="sd__section-head">
+              <h2 class="section-title">
+                {{ base() + '.sections.' + section.key + '.title' | translate }}
+              </h2>
+            </div>
+            <div class="sd-faq__grid">
+              @for (faqKey of section.items; track faqKey) {
+                <article class="sd-faq__item" [class.is-open]="openFaq() === faqKey">
+                  <button
+                    type="button"
+                    class="sd-faq__question"
+                    [id]="'sd-faq-question-' + page.slug + '-' + faqKey"
+                    [attr.aria-expanded]="openFaq() === faqKey"
+                    [attr.aria-controls]="'sd-faq-answer-' + page.slug + '-' + faqKey"
+                    (click)="toggleFaq(faqKey)"
+                  >
+                    <span>
+                      {{ base() + '.sections.' + section.key + '.' + faqKey + '.q' | translate }}
+                    </span>
+                    <app-icon
+                      class="sd-faq__chevron"
+                      [class.is-open]="openFaq() === faqKey"
+                      name="chevron"
+                      [size]="20"
+                    />
+                  </button>
+                  <div
+                    class="sd-faq__answer"
+                    role="region"
+                    [id]="'sd-faq-answer-' + page.slug + '-' + faqKey"
+                    [attr.aria-labelledby]="'sd-faq-question-' + page.slug + '-' + faqKey"
+                    [hidden]="openFaq() !== faqKey"
+                  >
+                    <p>
+                      {{ base() + '.sections.' + section.key + '.' + faqKey + '.a' | translate }}
+                    </p>
+                  </div>
+                </article>
+              }
+            </div>
+          }
+        }
+      </div>
+    </section>
+  }
+
+  <section class="section sd__cta">
+    <div class="container">
+      <div class="sd__cta-panel grid-bg">
+        <div class="sd__cta-glow" aria-hidden="true"></div>
+        <div class="sd__cta-content">
+          <h2 class="sd__cta-title">{{ base() + '.cta.title' | translate }}</h2>
+          <p class="sd__cta-lead">{{ base() + '.cta.lead' | translate }}</p>
+          <a class="btn btn--primary sd__cta-button" [routerLink]="contactLink()">
+            {{ base() + '.cta.button' | translate }}
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+}

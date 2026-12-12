@@ -1,0 +1,134 @@
+<app-page-hero eyebrow="care.breadcrumb" title="care.title" lead="care.lead" />
+
+<section class="section care-plans">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <span class="eyebrow">{{ 'care.plans.eyebrow' | translate }}</span>
+      <h2 class="section-title">{{ 'care.plans.title' | translate }}</h2>
+      <p class="section-lead">{{ 'care.plans.lead' | translate }}</p>
+    </div>
+
+    <div class="care-plans__grid">
+      @for (plan of plans; track plan.key) {
+        <article class="care-plan" [class.care-plan--featured]="plan.featured">
+          @if (plan.featured) {
+            <span class="care-plan__ribbon">{{ 'care.plans.popular' | translate }}</span>
+          }
+          <span class="care-plan__badge">{{ 'care.plans.badge' | translate }}</span>
+          <h3 class="care-plan__name">
+            {{ 'care.plans.items.' + plan.key + '.name' | translate }}
+          </h3>
+          <p class="care-plan__tagline">
+            {{ 'care.plans.items.' + plan.key + '.tagline' | translate }}
+          </p>
+          <div class="care-plan__price-row">
+            <span class="care-plan__price" dir="ltr">{{ 'care.plans.currency' | translate }} {{ plan.price | number }}</span>
+            <span class="care-plan__per">{{ 'care.plans.per' | translate }}</span>
+          </div>
+          <a
+            class="btn btn--block care-plan__cta"
+            [class.btn--primary]="plan.featured"
+            [class.btn--ghost]="!plan.featured"
+            [routerLink]="contactLink()"
+          >
+            {{ 'care.plans.cta' | translate }}
+          </a>
+          <ul class="care-plan__features">
+            @for (feature of plan.features; track feature) {
+              <li>
+                <app-icon name="check" [size]="18" />
+                <span>
+                  {{ 'care.plans.items.' + plan.key + '.features.' + feature | translate }}
+                </span>
+              </li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section care-reasons">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <span class="eyebrow">{{ 'care.reasons.eyebrow' | translate }}</span>
+      <h2 class="section-title">{{ 'care.reasons.title' | translate }}</h2>
+      <p class="section-lead">{{ 'care.reasons.lead' | translate }}</p>
+    </div>
+
+    <div class="care-reasons__grid">
+      @for (reason of reasons; track reason.key) {
+        <article class="care-reason">
+          <span class="care-reason__icon">
+            <app-icon [name]="reason.icon" [size]="26" />
+          </span>
+          <h3 class="care-reason__title">
+            {{ 'care.reasons.items.' + reason.key + '.title' | translate }}
+          </h3>
+          <p class="care-reason__desc">
+            {{ 'care.reasons.items.' + reason.key + '.desc' | translate }}
+          </p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section care-perks">
+  <div class="container">
+    <div class="care-perks__panel">
+      @for (perk of perks; track perk; let i = $index) {
+        <div class="care-perk">
+          <span class="care-perk__icon">
+            <app-icon [name]="perkIcons[i]" [size]="24" />
+          </span>
+          <strong class="care-perk__label">{{ 'care.perks.' + perk | translate }}</strong>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section care-faq">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <span class="eyebrow">{{ 'care.faq.eyebrow' | translate }}</span>
+      <h2 class="section-title">{{ 'care.faq.title' | translate }}</h2>
+    </div>
+
+    <div class="care-faq__grid">
+      @for (key of faq; track key) {
+        <article class="care-faq__item" [class.is-open]="openFaq() === key">
+          <button
+            type="button"
+            class="care-faq__question"
+            [id]="'care-faq-question-' + key"
+            [attr.aria-expanded]="openFaq() === key"
+            [attr.aria-controls]="'care-faq-answer-' + key"
+            (click)="toggleFaq(key)"
+          >
+            <span>{{ 'care.faq.items.' + key + '.q' | translate }}</span>
+            <app-icon
+              class="care-faq__chevron"
+              [class.is-open]="openFaq() === key"
+              name="chevron"
+              [size]="20"
+            />
+          </button>
+          <div
+            class="care-faq__answer"
+            role="region"
+            [id]="'care-faq-answer-' + key"
+            [attr.aria-labelledby]="'care-faq-question-' + key"
+            [hidden]="openFaq() !== key"
+          >
+            <p>{{ 'care.faq.items.' + key + '.a' | translate }}</p>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<app-cta-band />

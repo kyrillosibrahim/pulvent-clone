@@ -1,0 +1,184 @@
+@if (project(); as p) {
+  @if (detail(); as d) {
+    <section class="pd-hero">
+      <div class="container pd-hero__inner">
+        <nav class="pd-crumbs" [attr.aria-label]="'projectDetail.breadcrumbProjects' | translate">
+          <a [routerLink]="homeLink()">{{ 'projectDetail.breadcrumbHome' | translate }}</a>
+          <span class="pd-crumbs__sep" aria-hidden="true">/</span>
+          <a [routerLink]="projectsLink()">{{ 'projectDetail.breadcrumbProjects' | translate }}</a>
+          <span class="pd-crumbs__sep" aria-hidden="true">/</span>
+          <span class="pd-crumbs__current">{{ 'projects.items.' + p.key + '.name' | translate }}</span>
+        </nav>
+        <h1 class="pd-hero__title">{{ 'projects.items.' + p.key + '.name' | translate }}</h1>
+        <span class="pd-hero__cat">{{ 'projects.cat.' + p.category | translate }}</span>
+      </div>
+    </section>
+
+    <section class="section pd">
+      <div class="container pd__layout">
+        <div class="pd__main">
+          <div class="pd-gallery">
+            <div class="pd-gallery__stage">
+              @for (shot of d.gallery; track shot; let i = $index) {
+                <img
+                  class="pd-gallery__img"
+                  [class.is-active]="i === active()"
+                  [src]="shot"
+                  [alt]="('projects.items.' + p.key + '.name' | translate) + ' — ' + (i + 1)"
+                  [attr.loading]="i === 0 ? 'eager' : 'lazy'"
+                  decoding="async"
+                  width="1600"
+                  height="696"
+                />
+              }
+
+              @if (d.gallery.length > 1) {
+                <button
+                  type="button"
+                  class="pd-gallery__nav pd-gallery__nav--prev"
+                  (click)="step(-1)"
+                  [attr.aria-label]="'projectDetail.prev' | translate"
+                >
+                  <app-icon name="chevron" [size]="20" />
+                </button>
+                <button
+                  type="button"
+                  class="pd-gallery__nav pd-gallery__nav--next"
+                  (click)="step(1)"
+                  [attr.aria-label]="'projectDetail.next' | translate"
+                >
+                  <app-icon name="chevron" [size]="20" />
+                </button>
+              }
+            </div>
+
+            @if (d.gallery.length > 1) {
+              <div class="pd-gallery__thumbs">
+                @for (shot of d.gallery; track shot; let i = $index) {
+                  <button
+                    type="button"
+                    class="pd-gallery__thumb"
+                    [class.is-active]="i === active()"
+                    (click)="show(i)"
+                    [attr.aria-label]="('projects.items.' + p.key + '.name' | translate) + ' — ' + (i + 1)"
+                  >
+                    <img [src]="shot" alt="" loading="lazy" decoding="async" width="320" height="139" />
+                  </button>
+                }
+              </div>
+            }
+          </div>
+
+          <p class="pd-lead">{{ 'projectDetail.items.' + p.key + '.lead' | translate }}</p>
+
+          @for (s of d.sections; track s.key) {
+            <h2 class="pd__heading">
+              {{ 'projectDetail.items.' + p.key + '.sections.' + s.key + '.title' | translate }}
+            </h2>
+            @if (s.kind === 'list') {
+              <ul class="pd-features">
+                @for (i of s.items; track i) {
+                  <li class="pd-features__item">
+                    <app-icon name="check" [size]="18" />
+                    <span>{{ 'projectDetail.items.' + p.key + '.sections.' + s.key + '.' + i | translate }}</span>
+                  </li>
+                }
+              </ul>
+            } @else {
+              @for (i of s.items; track i) {
+                <p class="pd__para">
+                  {{ 'projectDetail.items.' + p.key + '.sections.' + s.key + '.' + i | translate }}
+                </p>
+              }
+            }
+          }
+        </div>
+
+        <aside class="pd__aside">
+          <div class="card pd-card">
+            <h2 class="pd-card__title">
+              <app-icon name="tag" [size]="18" />
+              {{ 'projectDetail.detailsTitle' | translate }}
+            </h2>
+            <dl class="pd-facts">
+              <div class="pd-facts__row">
+                <dt>{{ 'projectDetail.nameLabel' | translate }}</dt>
+                <dd>{{ 'projects.items.' + p.key + '.name' | translate }}</dd>
+              </div>
+              @if (d.year) {
+                <div class="pd-facts__row">
+                  <dt>{{ 'projectDetail.yearLabel' | translate }}</dt>
+                  <dd>{{ d.year }}</dd>
+                </div>
+              }
+              <div class="pd-facts__row">
+                <dt>{{ 'projectDetail.categoryLabel' | translate }}</dt>
+                <dd>{{ 'projects.cat.' + p.category | translate }}</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="card pd-card">
+            <h2 class="pd-card__title">
+              <app-icon name="link" [size]="18" />
+              {{ 'projectDetail.linksTitle' | translate }}
+            </h2>
+            <div class="pd-links">
+              @if (d.links.visit) {
+                <a class="btn btn--primary btn--block" [href]="d.links.visit" target="_blank" rel="noopener">
+                  <app-icon name="globe" [size]="18" />
+                  {{ 'projectDetail.visitSite' | translate }}
+                </a>
+              }
+              @if (d.links.googlePlay) {
+                <a class="btn btn--play btn--block" [href]="d.links.googlePlay" target="_blank" rel="noopener">
+                  <app-icon name="google-play" [size]="18" [solid]="true" />
+                  {{ 'projectDetail.googlePlay' | translate }}
+                </a>
+              }
+              @if (d.links.appStore) {
+                <a class="btn btn--store btn--block" [href]="d.links.appStore" target="_blank" rel="noopener">
+                  <app-icon name="apple" [size]="18" [solid]="true" />
+                  {{ 'projectDetail.appStore' | translate }}
+                </a>
+              }
+            </div>
+          </div>
+
+          <div class="card pd-card">
+            <h2 class="pd-card__title">
+              <app-icon name="share" [size]="18" />
+              {{ 'projectDetail.shareTitle' | translate }}
+            </h2>
+            <div class="pd-share">
+              <button type="button" class="pd-share__btn" (click)="copyLink()" [attr.aria-label]="'projectDetail.copy' | translate">
+                <app-icon name="copy" [size]="18" />
+              </button>
+              <a class="pd-share__btn" [href]="shareLinks().whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <app-icon name="whatsapp" [size]="18" [solid]="true" />
+              </a>
+              <a class="pd-share__btn" [href]="shareLinks().telegram" target="_blank" rel="noopener" aria-label="Telegram">
+                <app-icon name="telegram" [size]="18" [solid]="true" />
+              </a>
+              <a class="pd-share__btn" [href]="shareLinks().x" target="_blank" rel="noopener" aria-label="X">
+                <app-icon name="x" [size]="18" [solid]="true" />
+              </a>
+              <a class="pd-share__btn" [href]="shareLinks().facebook" target="_blank" rel="noopener" aria-label="Facebook">
+                <app-icon name="facebook" [size]="18" [solid]="true" />
+              </a>
+            </div>
+            <p class="pd-share__note" role="status">
+              @if (copied()) { {{ 'projectDetail.copied' | translate }} }
+            </p>
+          </div>
+
+          <a class="pd-back" [routerLink]="projectsLink()">
+            {{ 'projectDetail.back' | translate }}
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <app-cta-band />
+  }
+}

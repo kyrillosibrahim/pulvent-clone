@@ -1,0 +1,25 @@
+<section class="section section--soft story">
+  <div class="container story__grid">
+    <div class="story__text" appReveal>
+      <span class="eyebrow">{{ 'about.storyTitle' | translate }}</span>
+      <h2 class="section-title">{{ 'about.lead' | translate }}</h2>
+      <p class="section-lead">{{ 'about.story' | translate }}</p>
+
+      <h3 class="story__stack-title">{{ 'about.stackTitle' | translate }}</h3>
+      <div class="story__stack">
+        @for (t of tech; track t.name) {
+          <span class="story__chip">{{ t.name }}</span>
+        }
+      </div>
+    </div>
+
+    <div class="story__stats">
+      @for (s of stats; track s.key; let i = $index) {
+        <div class="card story__stat" [appReveal]="i * 80">
+          <span class="story__stat-num"><span [appCountUp]="s.value" [suffix]="s.suffix">{{ s.value }}{{ s.suffix }}</span></span>
+          <span class="story__stat-label">{{ 'stats.' + s.key | translate }}</span>
+        </div>
+      }
+    </div>
+  </div>
+</section>

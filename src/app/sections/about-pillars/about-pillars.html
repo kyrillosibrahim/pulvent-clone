@@ -1,0 +1,22 @@
+<section class="section about">
+  <div class="container">
+    @if (showHeader()) {
+      <div class="section-head section-head--center">
+        <span class="eyebrow">{{ 'about.badge' | translate }}</span>
+        <h2 class="section-title">{{ 'about.title' | translate }}</h2>
+        <p class="section-lead">{{ 'about.lead' | translate }}</p>
+      </div>
+    }
+
+    <div class="about__grid">
+      @for (p of pillars; track p.key; let i = $index) {
+        <article class="about__pillar" [appReveal]="i * 90">
+          <span class="about__num">0{{ i + 1 }}</span>
+          <span class="about__icon"><app-icon [name]="p.icon" [size]="26" /></span>
+          <h3 class="about__name">{{ 'about.pillars.' + p.key + '.title' | translate }}</h3>
+          <p class="about__desc">{{ 'about.pillars.' + p.key + '.desc' | translate }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>

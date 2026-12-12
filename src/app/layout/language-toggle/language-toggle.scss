@@ -1,0 +1,19 @@
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--c-ink-2);
+  background: #fff;
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-pill);
+  transition: border-color .2s ease, color .2s ease, background .2s ease;
+}
+.lang-toggle:hover {
+  border-color: var(--c-accent);
+  color: var(--c-accent);
+  background: var(--c-accent-soft);
+}
+.lang-toggle svg { flex: none; }

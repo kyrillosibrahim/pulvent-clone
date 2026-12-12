@@ -1,0 +1,23 @@
+<section class="section services">
+  <div class="container">
+    @if (showHeader()) {
+      <div class="section-head section-head--center">
+        <span class="eyebrow">{{ 'services.badge' | translate }}</span>
+        <h2 class="section-title">{{ 'services.title' | translate }}</h2>
+        <p class="section-lead">{{ 'services.lead' | translate }}</p>
+      </div>
+    }
+
+    <div class="services__grid">
+      @for (s of services; track s.key; let i = $index) {
+        <article class="card services__card" [appReveal]="i * 70">
+          <span class="services__icon">
+            <app-icon [name]="s.icon" [size]="26" />
+          </span>
+          <h3 class="services__name">{{ 'services.' + s.key + '.title' | translate }}</h3>
+          <p class="services__desc">{{ 'services.' + s.key + '.desc' | translate }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>

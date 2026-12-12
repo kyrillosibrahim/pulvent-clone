@@ -1,0 +1,34 @@
+<section class="section section--soft results">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <span class="eyebrow">{{ 'results.badge' | translate }}</span>
+      <h2 class="section-title">{{ 'results.title' | translate }}</h2>
+      <p class="section-lead">{{ 'results.lead' | translate }}</p>
+    </div>
+
+    <div class="results__grid">
+      @for (s of studies; track s.name; let i = $index) {
+        <article class="card results__card" [appReveal]="i * 70">
+          <header class="results__head">
+            <h3 class="results__name">{{ s.name }}</h3>
+            <span class="results__sector">{{ 'results.sectors.' + s.sectorKey | translate }}</span>
+          </header>
+          <ul class="results__metrics">
+            <li>
+              <span class="results__value"><span [appCountUp]="s.sales" suffix="%">+{{ s.sales }}%</span></span>
+              <span class="results__label">{{ 'results.sales' | translate }}</span>
+            </li>
+            <li>
+              <span class="results__value"><span [appCountUp]="s.engagement" suffix="%">+{{ s.engagement }}%</span></span>
+              <span class="results__label">{{ 'results.engagement' | translate }}</span>
+            </li>
+            <li>
+              <span class="results__value"><span [appCountUp]="s.awareness" suffix="%">+{{ s.awareness }}%</span></span>
+              <span class="results__label">{{ 'results.awareness' | translate }}</span>
+            </li>
+          </ul>
+        </article>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+.cta__panel {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background-color: var(--c-ink);
+  padding: clamp(40px, 6vw, 76px);
+  text-align: center;
+}
+.cta__glow {
+  position: absolute;
+  inset-block-start: -40%;
+  /* centre without translateX — that pushed the glow off-panel in RTL */
+  inset-inline: 0;
+  margin-inline: auto;
+  width: min(680px, 90%);
+  height: 420px;
+  background: radial-gradient(circle, rgba(244,68,46,.38) 0, transparent 68%);
+  pointer-events: none;
+}
+.cta__content { position: relative; z-index: 1; }
+.cta__title {
+  color: #fff;
+  font-size: clamp(24px, 3vw, 34px);
+  max-width: 22ch;
+  margin-inline: auto;
+}
+.cta__lead {
+  color: #b5b5b5;
+  font-size: clamp(15px, 1.2vw, 17px);
+  max-width: 50ch;
+  margin: 14px auto 0;
+}
+.cta__btn { margin-top: 32px; }

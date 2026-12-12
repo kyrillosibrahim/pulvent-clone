@@ -1,0 +1,70 @@
+<section class="section projects">
+  <div class="container">
+    @if (showHeader()) {
+      <div class="section-head projects__head">
+        <div>
+          <span class="eyebrow">{{ 'projects.badge' | translate }}</span>
+          <h2 class="section-title">{{ 'projects.title' | translate }}</h2>
+          <p class="section-lead">{{ 'projects.lead' | translate }}</p>
+        </div>
+        @if (canShowAll()) {
+          <a class="btn btn--ghost projects__all" [routerLink]="projectsLink()">
+            {{ 'projects.all' | translate }}
+            <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        }
+      </div>
+    }
+
+    <div class="projects__grid" [class.projects__grid--sparse]="isSparse()">
+      @for (p of items(); track p.key; let i = $index) {
+        @if (p.slug) {
+          <a class="card projects__card" [routerLink]="detailLink(p)" [appReveal]="i * 60">
+            <ng-container *ngTemplateOutlet="cardInner; context: { $implicit: p }" />
+          </a>
+        } @else {
+          <a class="card projects__card" [href]="p.url" target="_blank" rel="noopener" [appReveal]="i * 60">
+            <ng-container *ngTemplateOutlet="cardInner; context: { $implicit: p }" />
+          </a>
+        }
+      }
+    </div>
+  </div>
+</section>
+
+<ng-template #cardInner let-p>
+  <div class="projects__thumb" [class.projects__thumb--fallback]="!p.image" [style.background]="p.image ? null : p.accent">
+    @if (p.image) {
+      <img
+        class="projects__img"
+        [src]="p.image"
+        [alt]="'projects.items.' + p.key + '.name' | translate"
+        loading="lazy"
+        decoding="async"
+        width="1000"
+        height="667"
+      />
+    } @else {
+      <span class="projects__mark">{{ ('projects.items.' + p.key + '.name' | translate).charAt(0) }}</span>
+    }
+    @if (p.tags.length) {
+      <div class="projects__cats">
+        @for (t of p.tags; track t) {
+          <span class="projects__cat">{{ 'projects.items.' + p.key + '.tags.' + t | translate }}</span>
+        }
+      </div>
+    } @else {
+      <span class="projects__cats">
+        <span class="projects__cat">{{ 'projects.cat.' + p.category | translate }}</span>
+      </span>
+    }
+  </div>
+  <div class="projects__body">
+    <h3 class="projects__name">{{ 'projects.items.' + p.key + '.name' | translate }}</h3>
+    <p class="projects__desc">{{ 'projects.items.' + p.key + '.desc' | translate }}</p>
+    <span class="projects__link">
+      {{ 'projects.view' | translate }}
+      <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </span>
+  </div>
+</ng-template>

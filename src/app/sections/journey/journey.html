@@ -1,0 +1,69 @@
+<section class="section journey">
+  <div class="container">
+    @if (showHeader()) {
+      <div class="section-head section-head--center">
+        <span class="eyebrow">{{ 'journey.badge' | translate }}</span>
+        <h2 class="section-title">
+          {{ 'journey.title' | translate }}
+          <span class="text-accent">{{ 'journey.titleAccent' | translate }}</span>
+        </h2>
+        <p class="section-lead">{{ 'journey.lead' | translate }}</p>
+      </div>
+    }
+
+    <div class="journey__arc">
+      <!-- Quadratic Bézier: x is linear in t, so the curve is exactly the parabola
+           the six step anchors were sampled from — every dot sits on the line. -->
+      <svg class="journey__curve" viewBox="0 0 1200 300" fill="none" aria-hidden="true">
+        <defs>
+          <marker
+            id="journey-arrow"
+            viewBox="0 0 10 10"
+            refX="8"
+            refY="5"
+            markerWidth="5"
+            markerHeight="5"
+            orient="auto"
+          >
+            <path d="M0 0 L10 5 L0 10 Z" />
+          </marker>
+        </defs>
+        <path d="M84 244 Q617 244 1150 84" marker-end="url(#journey-arrow)" />
+      </svg>
+
+      @for (s of steps; track s.key; let i = $index; let last = $last) {
+        <div
+          class="journey__step"
+          [class.journey__step--first]="i === 0"
+          [class.journey__step--last]="last"
+          [style.--x]="s.x + '%'"
+          [style.--y]="s.y + '%'"
+          [appReveal]="i * 90"
+        >
+          <span class="journey__emoji" aria-hidden="true">{{ s.emoji }}</span>
+          <span class="journey__dot">0{{ i + 1 }}</span>
+          <div class="journey__text">
+            <h3 class="journey__name">{{ 'journey.steps.' + s.key + '.title' | translate }}</h3>
+            <p class="journey__desc">{{ 'journey.steps.' + s.key + '.desc' | translate }}</p>
+          </div>
+        </div>
+      }
+    </div>
+
+    <ul class="journey__promises">
+      @for (p of promises; track p.key; let i = $index) {
+        <li class="card journey__promise" [appReveal]="i * 70">
+          <span class="journey__promise-icon" aria-hidden="true">{{ p.emoji }}</span>
+          <div>
+            <h3 class="journey__promise-name">
+              {{ 'journey.promises.' + p.key + '.title' | translate }}
+            </h3>
+            <p class="journey__promise-desc">
+              {{ 'journey.promises.' + p.key + '.desc' | translate }}
+            </p>
+          </div>
+        </li>
+      }
+    </ul>
+  </div>
+</section>

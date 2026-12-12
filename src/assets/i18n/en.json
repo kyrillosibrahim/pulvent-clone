@@ -1,0 +1,924 @@
+{
+  "brand": "Nexora",
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "cta": "Let's talk",
+    "primaryLabel": "Primary navigation",
+    "menuToggleLabel": "Toggle menu",
+    "mega": {
+      "title": "Services menu",
+      "toggleLabel": "Open the services menu",
+      "heading": "Technology that fits how you work",
+      "lead": "From building sites and apps, to securing your data and looking after your site after launch.",
+      "cta": "All services",
+      "links": {
+        "care": "Dedicated care for your site",
+        "software": "Software and apps",
+        "security": "Security and data protection",
+        "erp": "ERP systems and automation",
+        "marketing": "Digital marketing and analytics",
+        "all": "All services"
+      },
+      "featureTitle": "See what we have been building",
+      "featureCta": "Projects"
+    },
+    "lang": "العربية"
+  },
+  "topbar": {
+    "emailLabel": "Email us",
+    "phoneLabel": "Call us"
+  },
+  "hero": {
+    "badge": "Digital solutions studio",
+    "title": "Integrated business solutions",
+    "subtitle": "We bridge the gap between ambitious vision and technical reality — building scalable software, automating operations and accelerating growth.",
+    "primary": "Book a call",
+    "secondary": "View our work",
+    "clients": "Clients",
+    "projects": "Projects",
+    "trusted": "Trusted by teams building the future"
+  },
+  "stats": {
+    "clients": "Happy clients",
+    "projects": "Delivered projects",
+    "experts": "Expert team members",
+    "years": "Years of experience"
+  },
+  "partners": {
+    "title": "Trusted by ambitious brands"
+  },
+  "services": {
+    "badge": "What we do",
+    "title": "Solutions engineered for growth",
+    "lead": "Eight connected disciplines that take your product from idea to measurable impact.",
+    "explore": "Explore services",
+    "software": {
+      "title": "Software Development",
+      "desc": "Full-stack engineering for responsive web portals and native iOS and Android apps, built for high performance and scale."
+    },
+    "it": {
+      "title": "IT Services",
+      "desc": "Scalable shared and VPS hosting environments tuned for speed, with expert server and domain management."
+    },
+    "marketing": {
+      "title": "Marketing",
+      "desc": "Data-driven growth strategies that turn attention into revenue."
+    },
+    "analytics": {
+      "title": "Analytics",
+      "desc": "Dashboards and mobile-app attribution that track every journey from click to conversion with AppsFlyer and Adjust."
+    },
+    "design": {
+      "title": "Design",
+      "desc": "Interfaces and brand identities that feel effortless and on-purpose."
+    },
+    "consulting": {
+      "title": "Consulting",
+      "desc": "Technology and product strategy to plan your next confident move."
+    },
+    "automation": {
+      "title": "Workflow Automation",
+      "desc": "Cut manual work with logic-based triggers using Microsoft Power Automate, Zapier and n8n."
+    },
+    "erp": {
+      "title": "ERP & CRM Systems",
+      "desc": "Deploy and customize leading platforms for finance, HR and supply-chain operations."
+    }
+  },
+  "care": {
+    "title": "Technical Care",
+    "lead": "Continuous technical upkeep for your site: monitoring, reviews, fixes and fast incident response.",
+    "breadcrumb": "Technical Care",
+    "plans": {
+      "eyebrow": "Available plans",
+      "title": "Pick the plan that fits you",
+      "lead": "Flexible plans built around what your site actually needs.",
+      "badge": "Technical care",
+      "popular": "Most popular",
+      "currency": "EGP",
+      "per": "/ month",
+      "cta": "Subscribe now",
+      "items": {
+        "basic": {
+          "name": "Care Basic",
+          "tagline": "Monitoring: round-the-clock uptime checks, error-log reviews, updates, small fixes and a monthly report.",
+          "features": {
+            "monitoring": "24/7 site monitoring",
+            "errorLog": "Monthly error-log review",
+            "updates": "System and plugin updates",
+            "smallFixes": "Small fixes, up to 30 minutes a month",
+            "report": "Monthly report and follow-up",
+            "anyPlatform": "Any platform or host",
+            "tickets": "Ticket-based support"
+          }
+        },
+        "pro": {
+          "name": "Care Pro",
+          "tagline": "Review: everything in Basic, plus a full technical review, code-issue triage, a security scan and up to an hour of fixes.",
+          "features": {
+            "monitoring": "24/7 site monitoring",
+            "errorLog": "Error-log review",
+            "fullReview": "Full technical review and code-issue triage",
+            "securityScan": "Security scan",
+            "fixes": "Fixes, up to one hour a month",
+            "report": "Monthly report and follow-up",
+            "priority": "Priority support"
+          }
+        },
+        "business": {
+          "name": "Care Business",
+          "tagline": "Protection: everything in Pro, plus a monthly full audit, breach response, extended fix time and a direct WhatsApp line.",
+          "features": {
+            "monitoring": "24/7 site monitoring",
+            "audit": "Monthly full site audit",
+            "breach": "Breach response and security fixes",
+            "extendedFixes": "Extended fixes, up to 2.5 hours a month",
+            "securityTriage": "Security scan and code-issue triage",
+            "report": "Monthly report and follow-up",
+            "priorityWhatsapp": "Priority support and direct WhatsApp"
+          }
+        }
+      }
+    },
+    "reasons": {
+      "eyebrow": "Why our technical care",
+      "title": "Your site, always watched by an engineering team",
+      "lead": "We monitor around the clock, catch code issues before they grow, and fix them fast — whatever platform your site runs on.",
+      "items": {
+        "anyPlatform": {
+          "title": "Any platform",
+          "desc": "Shopify, Easy Orders, WordPress or anything custom — we are not tied to one host."
+        },
+        "monitoring": {
+          "title": "Round-the-clock monitoring",
+          "desc": "We watch your uptime around the clock and move the moment something stops."
+        },
+        "earlyDetect": {
+          "title": "Early detection",
+          "desc": "Regular error-log reviews and code-issue triage before small problems grow."
+        },
+        "breach": {
+          "title": "Breach response",
+          "desc": "If your site is compromised we move fast: clean-up, patch the hole, restore."
+        },
+        "reporting": {
+          "title": "Transparent reporting",
+          "desc": "A written monthly report of everything we did, plus direct follow-up."
+        },
+        "team": {
+          "title": "Arabic-speaking team",
+          "desc": "Support in your language and direct follow-up, on a clear contract with no surprises."
+        }
+      }
+    },
+    "perks": {
+      "report": "Written monthly report",
+      "noLockIn": "No long lock-in",
+      "payment": "Flexible local payment",
+      "response": "Fast incident response"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Questions about technical care",
+      "items": {
+        "platform": {
+          "q": "My site is on Shopify or Easy Orders — can you look after it?",
+          "a": "Yes. Technical care works on any platform: monitoring, reviews, fixes and incident response — wherever your site is hosted."
+        },
+        "vsHosting": {
+          "q": "What is the difference between care and hosting?",
+          "a": "Hosting is where your site lives. Care is a human team watching it and fixing its technical problems — even if it is hosted somewhere else."
+        },
+        "scope": {
+          "q": "Does care include new content or new development?",
+          "a": "No. Care covers technical upkeep and fixes. Content, development and marketing are separate services with their own pricing."
+        },
+        "overage": {
+          "q": "What if a problem needs more hours than the plan covers?",
+          "a": "We send you a clear quote for the extra work before we start — never a surprise cost."
+        }
+      }
+    }
+  },
+  "solutions": {
+    "badge": "Ready-made solutions",
+    "title": "What is your goal",
+    "titleAccent": "right now?",
+    "lead": "Pick your goal and we will show you the solutions and services that get you there.",
+    "offersLabel": "Suggested for you",
+    "deliverLabel": "What you get",
+    "start": "Start now",
+    "contact": "Talk to us",
+    "items": {
+      "security": {
+        "tab": "Data protection",
+        "title": "Protect your data and your clients' trust",
+        "lead": "We secure your data, transactions and applications with current protection and encryption practices.",
+        "chips": {
+          "ssl": "SSL certificates",
+          "servers": "Server hardening",
+          "backup": "Backups",
+          "monitoring": "Security monitoring"
+        },
+        "points": {
+          "review": "Risk review and a hardening plan",
+          "setup": "SSL and backup set up",
+          "recovery": "Monitoring and recovery steps"
+        }
+      },
+      "mobile": {
+        "tab": "Mobile app",
+        "title": "A mobile app that keeps you close to your customers",
+        "lead": "We build iOS and Android apps with an easy experience and full integration with your systems.",
+        "chips": {
+          "ios": "iOS app",
+          "android": "Android",
+          "push": "Smart notifications",
+          "ux": "Simple interface"
+        },
+        "points": {
+          "journey": "A clear user journey and screens",
+          "architecture": "App architecture ready to integrate",
+          "launch": "Notifications and store launch support"
+        }
+      },
+      "website": {
+        "tab": "Professional site",
+        "title": "A professional site that raises trust",
+        "lead": "We design and build a fast, responsive site that shows your services clearly and turns visitors into clients.",
+        "chips": {
+          "design": "UI/UX design",
+          "dashboard": "Admin dashboard",
+          "web": "Web development",
+          "seo": "SEO"
+        },
+        "points": {
+          "structure": "A clear page structure",
+          "conversion": "Contact paths focused on conversion",
+          "content": "Content management ready to update"
+        }
+      }
+    }
+  },
+  "journey": {
+    "badge": "How we work",
+    "title": "From an idea to",
+    "titleAccent": "digital success",
+    "lead": "We walk with you at every step until the idea becomes a product that works and grows.",
+    "steps": {
+      "idea": {
+        "title": "Idea",
+        "desc": "We turn what's in your head into a clear plan."
+      },
+      "design": {
+        "title": "Design",
+        "desc": "A modern, distinctive user experience."
+      },
+      "build": {
+        "title": "Development",
+        "desc": "Solid engineering and high performance."
+      },
+      "hosting": {
+        "title": "Hosting",
+        "desc": "Secure, fast infrastructure."
+      },
+      "marketing": {
+        "title": "Marketing",
+        "desc": "We put your product in front of the right people."
+      },
+      "launch": {
+        "title": "Launch & growth",
+        "desc": "We stay with you after launch so you keep scaling."
+      }
+    },
+    "promises": {
+      "support": {
+        "title": "Ongoing support",
+        "desc": "A team that answers after delivery, not just before it."
+      },
+      "onTime": {
+        "title": "On-time delivery",
+        "desc": "An agreed timeline that we hold ourselves to."
+      },
+      "transparent": {
+        "title": "Transparent process",
+        "desc": "You always know where the work stands."
+      },
+      "team": {
+        "title": "Dedicated team",
+        "desc": "Specialist skills for each part of your project."
+      }
+    }
+  },
+  "projects": {
+    "badge": "Selected work",
+    "title": "Projects that made an impact",
+    "lead": "A selection of products, platforms and experiences we've shipped for our partners.",
+    "view": "Visit project",
+    "all": "See all projects",
+    "cat": {
+      "suite": "Web, App & Dashboard",
+      "website": "Website",
+      "webapp": "Web Application",
+      "mobileweb": "Mobile App & Web",
+      "platform": "Platform"
+    },
+    "items": {
+      "insta-souq": {
+        "name": "Insta Souq",
+        "desc": "A complete business directory and digital marketplace bringing stores, services and customers together in one place.",
+        "tags": {
+          "app": "Mobile app",
+          "web": "Website",
+          "dash": "Admin dashboard"
+        }
+      },
+      "stride": {
+        "name": "Stride",
+        "desc": "A complete real-estate platform that lets brokers manage projects, clients and commissions from one place.",
+        "tags": {
+          "app": "Mobile app",
+          "dash": "Admin dashboard"
+        }
+      },
+      "workwise": {
+        "name": "WorkWise",
+        "desc": "A recruitment platform connecting companies with job seekers, with per-company application forms and a full admin dashboard.",
+        "tags": {
+          "web": "Website",
+          "dash": "Admin dashboard"
+        }
+      },
+      "zahra-egypt": {
+        "name": "ZahraEgypt",
+        "desc": "A specialised beauty and personal-care e-commerce app with 1,000+ products from leading global brands.",
+        "tags": {
+          "app": "Mobile app",
+          "web": "Website",
+          "dash": "Admin dashboard"
+        }
+      }
+    }
+  },
+  "projectDetail": {
+    "breadcrumbHome": "Home",
+    "breadcrumbProjects": "Projects",
+    "back": "All projects",
+    "detailsTitle": "Project details",
+    "nameLabel": "Project name",
+    "yearLabel": "Year",
+    "categoryLabel": "Category",
+    "linksTitle": "Project links",
+    "visitSite": "Visit website",
+    "googlePlay": "Google Play",
+    "appStore": "App Store",
+    "shareTitle": "Share project",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "prev": "Previous",
+    "next": "Next",
+    "items": {
+      "insta-souq": {
+        "lead": "A full marketplace and digital business directory that connects business owners with their customers through a mobile app, a website and an admin dashboard.",
+        "sections": {
+          "about": {
+            "title": "About the project",
+            "p1": "Insta Souq is an end-to-end product we built from the ground up to work as a business directory and an online marketplace at the same time. It brings together thousands of stores, products and services, and lets customers discover them and reach their owners directly.",
+            "p2": "We built the product as three connected layers: a Flutter mobile app running on Android and iOS, an Angular website, and a full admin dashboard — all sitting on a PHP backend with a MySQL database.",
+            "p3": "The interface was designed Arabic-first with full RTL support, with particular care for browsing speed on slow networks and for a search experience that gets the user to the right store in as few steps as possible."
+          },
+          "features": {
+            "title": "Key features",
+            "f1": "Fast search with advanced filters by category and location",
+            "f2": "Store and product pages with image galleries and ratings",
+            "f3": "Orders, favourites and direct chat with the merchant",
+            "f4": "Real-time notifications for orders, offers and updates",
+            "f5": "A merchant panel that tracks interested leads and their activity",
+            "f6": "Arabic-first interface with full RTL support on every device"
+          }
+        }
+      },
+      "stride": {
+        "lead": "A complete real-estate platform for brokers that brings project browsing, client records, commission maths and deal closing together in one place.",
+        "sections": {
+          "about": {
+            "title": "About the project",
+            "p1": "Stride is a specialised real-estate platform we built to be a broker's complete working tool: browsing projects and following their details, calculating commissions and expected profit, and managing client data through to closing the deal — all from one place.",
+            "p2": "In a market that runs on how fast you can reach the right information and how closely you follow your clients, a broker needs one platform instead of jumping between scattered files, spreadsheets and apps.",
+            "p3": "The platform was designed around how brokers actually work in the Egyptian and wider Arab market, with the focus on fast access to information, ease of use, and running deals more efficiently."
+          },
+          "capabilities": {
+            "title": "What the platform gives a broker",
+            "c1": "Browse the available real-estate projects",
+            "c2": "Follow unit details and pricing",
+            "c3": "Calculate commissions and expected profit",
+            "c4": "Record and track property deals",
+            "c5": "Move deals smoothly through to closing",
+            "c6": "Reach the information quickly from anywhere"
+          },
+          "modules": {
+            "title": "What we built",
+            "p1": "Project browsing — brokers reach a database of available projects showing photos, location, developer, payment plans, reservation deposit, instalment years, delivery date and unit prices, so they can give a client accurate information fast and professionally.",
+            "p2": "Commission calculator — one of the platform's most important tools. The broker enters the deal value and the system works out the total commission, the broker's net earnings, the different split ratios and the expected profit, making the decision faster and letting them weigh the return before closing.",
+            "p3": "Deal management and closing — a dedicated system holding the project, unit, client, developer and sales-rep details along with contact information, so every part of a deal can be recorded and followed through to completion.",
+            "p4": "An experience that works on every device — the platform runs well on phones, tablets and desktops, with fast, simple interfaces that let brokers reach information on the move or while sitting with a client."
+          },
+          "tech": {
+            "title": "Technical highlights",
+            "t1": "Fast data rendering even with a large number of projects and deals",
+            "t2": "Advanced security standards protecting client and deal data",
+            "t3": "Data organised and linked for quick access and efficient operations",
+            "t4": "A flexible architecture that scales and takes new features later",
+            "t5": "Fully responsive design across every screen size"
+          },
+          "challenge": {
+            "title": "The challenge we solved",
+            "p1": "The hardest part was giving brokers instant access to property information while they are with a client, and letting them calculate the commission and manage the deal from the same place. We answered it with straightforward interfaces and a careful data structure that cuts the time it takes to find anything and improves the day-to-day working experience."
+          },
+          "why": {
+            "title": "Why Stride stands out",
+            "w1": "A platform built specifically for real-estate brokers",
+            "w2": "Projects and deals managed from one place",
+            "w3": "A professional commission calculator",
+            "w4": "Simple, fast interfaces",
+            "w5": "Full support for working from a phone",
+            "w6": "A technical foundation that scales"
+          }
+        }
+      },
+      "workwise": {
+        "lead": "A recruitment portal connecting companies with job seekers, where every company builds its own application form and a full admin dashboard covers the entire site.",
+        "sections": {
+          "about": {
+            "title": "About the project",
+            "p1": "WorkWise is a recruitment portal we built as a two-sided marketplace: companies publish their vacancies and receive applicants, while job seekers explore openings and apply in a few steps.",
+            "p2": "The platform runs on Laravel 11 over PHP 8.2 with Tailwind and Vite and a MySQL database, and is live at workwiseegy.com.",
+            "p3": "The interface was designed with light and dark modes covering every section of the site, and job pages carry the detail an applicant needs before deciding to apply."
+          },
+          "capabilities": {
+            "title": "What the platform offers",
+            "c1": "Sign up in one of three roles: job seeker, team member, or partner company",
+            "c2": "Browse and filter vacancies by company, field and location",
+            "c3": "Job pages showing salary, work mode, hiring stages and benefits",
+            "c4": "Custom application forms each company builds for itself",
+            "c5": "Profile pages for partner companies and their open roles",
+            "c6": "A blog and client testimonials with comment moderation"
+          },
+          "modules": {
+            "title": "What we built",
+            "p1": "A full admin dashboard — managing companies, vacancies, users, applications, the blog and testimonials, behind a login gate separate from ordinary site accounts.",
+            "p2": "An application form builder — every company builds its own form with the fields it actually needs, so applicant data arrives structured and ready to review instead of forced through one generic form.",
+            "p3": "Rich job data — each vacancy carries its category, salary with currency and type, availability, training, work mode, hiring stages, posting date, qualifications, schedule and benefits.",
+            "p4": "A visitor message inbox — the contact form posts straight into a dedicated tab in the dashboard and confirms to the visitor instantly without reloading the page."
+          },
+          "tech": {
+            "title": "Technical highlights",
+            "t1": "Laravel 11 on PHP 8.2 with Tailwind and Vite for the build",
+            "t2": "Light and dark modes covering every section of the site",
+            "t3": "Fully responsive design across all screen sizes",
+            "t4": "Static assets separated from application code in production",
+            "t5": "A MySQL database with a structure that scales"
+          },
+          "why": {
+            "title": "Why WorkWise stands out",
+            "w1": "A two-sided marketplace serving companies and candidates alike",
+            "w2": "Flexible application forms that differ per company",
+            "w3": "An admin dashboard covering every piece of site content",
+            "w4": "Detailed job pages that cut down applicant questions",
+            "w5": "A visual identity that works in both light and dark"
+          }
+        }
+      },
+      "zahra-egypt": {
+        "lead": "We built ZahraEgypt as one of Egypt's largest online beauty stores, bringing 1,000+ global products into a fast, complete mobile shopping experience.",
+        "sections": {
+          "about": {
+            "title": "About the project",
+            "p1": "ZahraEgypt is a specialised e-commerce app we built to deliver a complete shopping experience for beauty and personal-care products, bringing together more than 1,000 products from leading global brands.",
+            "p2": "The platform covers skincare, haircare, makeup and health products, with an attractive interface designed to showcase every item and make discovery and selection easier, alongside fast delivery and competitive prices.",
+            "p3": "We connected the app to a comprehensive admin dashboard for managing products, brands, categories and offers, keeping the large catalogue organised and easy to update as the platform grows."
+          },
+          "features": {
+            "title": "What we built",
+            "f1": "A mobile app compatible with iOS and Android",
+            "f2": "A catalogue of 1,000+ products from global brands",
+            "f3": "Specialised categories for skincare, haircare, makeup and health",
+            "f4": "Rich product pages covering ingredients, usage instructions and ratings",
+            "f5": "Multiple high-quality images for every product",
+            "f6": "Smart search supporting Arabic and English",
+            "f7": "Advanced filters by brand, category, price and skin type",
+            "f8": "A shopping cart and wishlist",
+            "f9": "A secure online payment gateway and cash on delivery",
+            "f10": "Real-time order tracking",
+            "f11": "Push notifications for offers and new products",
+            "f12": "Coupons and exclusive offers",
+            "f13": "User ratings and reviews"
+          },
+          "challenge": {
+            "title": "Technical challenges",
+            "p1": "Building a beauty e-commerce app meant handling complex categories, a multi-brand catalogue and high-quality product imagery while keeping loading fast despite the volume of visual content. We used advanced image optimisation and a CDN to speed up image delivery, backed by scalable architecture that can accommodate catalogue growth with ease."
+          },
+          "why": {
+            "title": "Why ZahraEgypt stands out",
+            "w1": "A large catalogue spanning a wide range of global brands",
+            "w2": "An attractive interface suited to beauty products",
+            "w3": "A smooth shopping experience from discovery to delivery",
+            "w4": "Offers and discounts that encourage repeat purchases",
+            "w5": "Scalable infrastructure built to support rapid growth"
+          }
+        }
+      }
+    }
+  },
+  "results": {
+    "badge": "Real outcomes",
+    "title": "Growth our clients can measure",
+    "lead": "Marketing and product work that moved the numbers that matter.",
+    "sales": "Sales",
+    "engagement": "Engagement",
+    "awareness": "Brand awareness",
+    "sectors": {
+      "furniture": "Furniture brand",
+      "consulting": "Consulting",
+      "supply": "Supply chain",
+      "fashion": "Fashion",
+      "bakery": "Bakery"
+    }
+  },
+  "about": {
+    "badge": "Who we are",
+    "title": "Turning ideas into innovative digital products",
+    "lead": "Nexora designs and builds scalable digital products, automates business processes and accelerates growth through intelligent technology.",
+    "pillars": {
+      "innovation": {
+        "title": "Innovation-driven architecture",
+        "desc": "We don't chase trends — we build for what's next with modern frameworks and future-proof foundations."
+      },
+      "performance": {
+        "title": "Performance-first strategy",
+        "desc": "Every line of code and every strategy is aligned with measurable growth, efficiency and ROI."
+      },
+      "human": {
+        "title": "Human-centered partnership",
+        "desc": "Great technology empowers people. We work transparently as an extension of your team."
+      }
+    },
+    "stackTitle": "Technologies we build with",
+    "storyTitle": "Built to be your technical partner",
+    "story": "From the first workshop to launch and beyond, we operate as an extension of your team — pragmatic, transparent and obsessed with outcomes."
+  },
+  "contact": {
+    "badge": "Get in touch",
+    "title": "Let's talk about your project",
+    "lead": "Tell us where you're headed and we'll help you get there. Book a call or send us a message.",
+    "form": {
+      "name": "Full name",
+      "phone": "Phone",
+      "email": "Email",
+      "message": "How can we help?",
+      "send": "Send message",
+      "sending": "Sending…",
+      "success": "Thanks! We'll get back to you shortly.",
+      "required": "This field is required",
+      "invalidEmail": "Please enter a valid email",
+      "error": "We could not send your message. Please try again or reach us on WhatsApp."
+    },
+    "book": "Book a call",
+    "whatsapp": "Chat on WhatsApp",
+    "orReach": "Or reach us directly",
+    "addressLabel": "Office",
+    "address": "Cairo, Egypt",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone"
+  },
+  "footer": {
+    "tagline": "Bridging ambitious vision and technical reality.",
+    "servicesTitle": "Services",
+    "companyTitle": "Company",
+    "contactTitle": "Contact",
+    "rights": "All rights reserved.",
+    "made": "Integrated business solutions."
+  },
+  "cta": {
+    "title": "Have a project in mind?",
+    "lead": "Let's turn your vision into a product your users will love.",
+    "button": "Start a conversation"
+  },
+  "servicePages": {
+    "web": {
+      "title": "Web Design & Development",
+      "lead": "We design and build websites on the latest technologies and international standards. From a simple brochure site to complex platforms and online stores, we deliver an outstanding user experience and exceptional performance.",
+      "whatsapp": "Chat on WhatsApp",
+      "sections": {
+        "intro": {
+          "title": "Your site is the face of your business",
+          "p1": "We have specialised in designing and building websites in Egypt since 2013, delivering more than 135 successful projects for clients across Egypt, Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain, Oman and Jordan. We build fast, secure, search-friendly sites — from a simple brochure site to a full online store or an integrated platform — using the latest technologies and an experienced team.",
+          "p2": "As proof of what we can deliver, we have built products that passed one million downloads.",
+          "p3": "Your website is the face of your business and your customers’ first impression. We do not just design a pretty interface — we build a marketing tool that brings you real customers and grows your sales."
+        },
+        "offer": {
+          "title": "The kinds of sites we build",
+          "corporate": {
+            "title": "Corporate websites",
+            "desc": "Present your business and services professionally and build customer trust."
+          },
+          "ecommerce": {
+            "title": "Online stores",
+            "desc": "Complete stores with payment, shipping and inventory management, ready to sell."
+          },
+          "platforms": {
+            "title": "Platforms and web apps",
+            "desc": "Admin systems, dashboards, booking and subscription platforms tailored to how you work."
+          },
+          "landing": {
+            "title": "Landing pages",
+            "desc": "Fast landing pages designed to turn visitors into customers."
+          }
+        },
+        "sectors": {
+          "title": "Sectors we serve",
+          "lead": "Every sector has its own requirements, and we design the right solution for each.",
+          "ecommerce": "E-commerce and retail",
+          "education": "Education and learning platforms",
+          "health": "Healthcare and clinics",
+          "realestate": "Real estate",
+          "food": "Restaurants and hospitality",
+          "corporate": "Corporate and professional services",
+          "gov": "Government bodies"
+        },
+        "why": {
+          "title": "Why build your site with us?",
+          "experience": {
+            "title": "Working since 2013",
+            "desc": "More than 13 years and over 135 successful projects across the Egyptian and Gulf markets."
+          },
+          "responsive": {
+            "title": "Responsive design",
+            "desc": "Your site works perfectly on phones, tablets and desktops."
+          },
+          "seo": {
+            "title": "SEO-ready from the ground up",
+            "desc": "We build on a sound technical structure that helps you rank on Google."
+          },
+          "speed": {
+            "title": "Exceptional speed",
+            "desc": "Fast load times that improve user experience and your search ranking."
+          },
+          "security": {
+            "title": "Security built in",
+            "desc": "We apply the highest security standards to protect your site and your customers’ data."
+          },
+          "cms": {
+            "title": "An easy admin panel",
+            "desc": "Manage your own content simply, with no technical background needed."
+          },
+          "support": {
+            "title": "Round-the-clock support and a full year of warranty",
+            "desc": "We stay with you after launch — the job does not end at handover."
+          }
+        },
+        "tech": {
+          "title": "Technologies and languages we work with",
+          "lead": "We pick the right technology for each project rather than tying ourselves to one language or tool. Our breadth lets us deliver any project on any stack it needs, whatever its size or complexity.",
+          "frontend": {
+            "title": "Frontend",
+            "desc": "Angular · React · Vue · Next.js · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind"
+          },
+          "backend": {
+            "title": "Backend",
+            "desc": "Laravel · PHP · Node.js · .NET (C#) · Python · Java · Express"
+          },
+          "mobile": {
+            "title": "Mobile apps",
+            "desc": "Flutter · React Native · Swift for iOS · Kotlin for Android"
+          },
+          "db": {
+            "title": "Databases",
+            "desc": "MySQL · PostgreSQL · MongoDB · Redis"
+          },
+          "cloud": {
+            "title": "Cloud hosting and operations",
+            "desc": "AWS · Google Cloud · Microsoft Azure · DigitalOcean · Docker · Kubernetes"
+          }
+        },
+        "process": {
+          "title": "How we work",
+          "discovery": {
+            "title": "Discovery and analysis",
+            "desc": "We listen to your goals and study your business, audience and competitors."
+          },
+          "design": {
+            "title": "Design",
+            "desc": "We design an attractive, easy interface and agree it with you before any code."
+          },
+          "build": {
+            "title": "Development",
+            "desc": "We build on the latest technologies with speed, security and SEO in mind."
+          },
+          "test": {
+            "title": "Testing",
+            "desc": "We test across every device and browser to confirm quality."
+          },
+          "launch": {
+            "title": "Launch",
+            "desc": "We publish the site and prepare it for search engines."
+          },
+          "support": {
+            "title": "Support and follow-up",
+            "desc": "We provide ongoing support and maintenance after launch."
+          }
+        },
+        "related": {
+          "title": "Services that complete your site",
+          "p1": "For a complete solution under one roof we also build mobile apps so you reach customers on their phones, provide fast and secure hosting and servers to run your site at peak performance, and offer ongoing technical care after launch."
+        },
+        "faq": {
+          "title": "Frequently asked questions",
+          "duration": {
+            "q": "How long does building a website take?",
+            "a": "It depends on the type and size of the site; a brochure site is faster than an online store or a custom platform. Once we understand your requirements we give you a clear timeline."
+          },
+          "cost": {
+            "q": "How much does a website cost?",
+            "a": "Cost varies with the type of site and the features you need. Get in touch for a free quote tailored to your project, with no obligation."
+          },
+          "seo": {
+            "q": "Are the sites search-engine friendly?",
+            "a": "Yes. We build every site on an SEO-ready technical structure so it is prepared to rank on Google from day one."
+          },
+          "mobile": {
+            "q": "Do the sites work on mobile phones?",
+            "a": "Absolutely. Every site we build is responsive and works perfectly on phones, tablets and desktops."
+          },
+          "ecommerce": {
+            "q": "Do you build online stores?",
+            "a": "Yes. We build complete stores with payment, shipping and inventory management suited to the Egyptian and Gulf markets."
+          },
+          "selfManage": {
+            "q": "Can I manage the site myself after handover?",
+            "a": "Yes. We hand over an easy admin panel that lets you edit content and add products or pages with no technical background."
+          },
+          "hosting": {
+            "q": "Do you provide hosting too?",
+            "a": "Yes. We offer fast, secure hosting on high-performance servers, so your site and hosting come from one place."
+          },
+          "afterLaunch": {
+            "q": "What happens after the site launches?",
+            "a": "We provide round-the-clock technical support and a full year of warranty, and stay your long-term partner."
+          }
+        }
+      },
+      "cta": {
+        "title": "Ready to start your project?",
+        "lead": "Turn your idea into a professional site that meets your goals. Get in touch now for your free quote and our team will get back to you shortly.",
+        "button": "Request a free quote"
+      }
+    },
+    "security": {
+      "title": "Security & Information Protection",
+      "lead": "We provide complete cybersecurity solutions to protect your digital infrastructure and your customers’ data — from vulnerability assessment to continuous monitoring and incident response.",
+      "whatsapp": "Chat on WhatsApp",
+      "sections": {
+        "intro": {
+          "title": "Security is no longer optional",
+          "p1": "We have specialised in cybersecurity services in Egypt since 2013, protecting your sites, apps, systems and data from breaches and online threats. As attacks keep rising, security is no longer a choice but a necessity to protect your business and your customers’ trust.",
+          "p2": "A single breach can cost you your data, your reputation and your money. We find the weak points before attackers exploit them, and build a wall of protection around your business."
+        },
+        "offer": {
+          "title": "The cybersecurity services we provide",
+          "scan": {
+            "title": "Vulnerability assessment",
+            "desc": "We find the weak points in your sites and systems before attackers do."
+          },
+          "pentest": {
+            "title": "Penetration testing",
+            "desc": "We simulate a real attack to expose vulnerabilities and fix them."
+          },
+          "appsec": {
+            "title": "Site and application security",
+            "desc": "Hardening your site and app against the most common attacks."
+          },
+          "netsec": {
+            "title": "Network and server security",
+            "desc": "Firewalls and hardening for your infrastructure."
+          },
+          "data": {
+            "title": "Data protection and encryption",
+            "desc": "Securing your company and customer data to the highest standards."
+          },
+          "monitor": {
+            "title": "Monitoring and incident response",
+            "desc": "Continuous monitoring and a fast response to any threat."
+          },
+          "cleanup": {
+            "title": "Breach and malware removal",
+            "desc": "Cleaning compromised sites and restoring them safely."
+          },
+          "consult": {
+            "title": "Security consulting and compliance",
+            "desc": "Guidance on security best practice and standards compliance."
+          }
+        },
+        "sectors": {
+          "title": "Sectors we serve",
+          "lead": "Any business holding data or running a system deserves protection.",
+          "ecommerce": "E-commerce and financial services",
+          "health": "Healthcare",
+          "education": "Education",
+          "corporate": "Companies and institutions",
+          "gov": "Government bodies"
+        },
+        "why": {
+          "title": "Why choose us for cybersecurity?",
+          "experience": {
+            "title": "Working since 2013",
+            "desc": "Years spent securing sites and systems for clients across Egypt and the Gulf."
+          },
+          "team": {
+            "title": "A specialist team",
+            "desc": "Information-security experts using the latest tools and techniques."
+          },
+          "privacy": {
+            "title": "Complete confidentiality",
+            "desc": "We handle your data with the highest standards of privacy and professionalism."
+          },
+          "reports": {
+            "title": "Clear reporting",
+            "desc": "We spell out the vulnerabilities, how severe they are, and how to fix them."
+          },
+          "proactive": {
+            "title": "Proactive protection",
+            "desc": "We find risks before they happen, not after."
+          },
+          "ongoing": {
+            "title": "Ongoing support",
+            "desc": "Your security is a continuous process, not a one-off job."
+          }
+        },
+        "process": {
+          "title": "How we secure your business",
+          "assess": {
+            "title": "Assessment",
+            "desc": "We scan your systems and sites to identify weak points."
+          },
+          "pentest": {
+            "title": "Penetration testing",
+            "desc": "We simulate real attacks to uncover vulnerabilities."
+          },
+          "fix": {
+            "title": "Remediation",
+            "desc": "We fix the vulnerabilities and apply the necessary protections."
+          },
+          "monitor": {
+            "title": "Continuous monitoring",
+            "desc": "We watch your systems and keep the protections up to date."
+          }
+        },
+        "related": {
+          "title": "Services that complete your security",
+          "p1": "For end-to-end protection we also design and build sites that are secure from the ground up, provide hosting and servers hardened to the highest standards, and offer ongoing technical care that watches your site around the clock."
+        },
+        "faq": {
+          "title": "Frequently asked questions",
+          "pentest": {
+            "q": "What is penetration testing and why do I need it?",
+            "a": "Penetration testing simulates a real attack on your site or system to uncover vulnerabilities before attackers exploit them, so you can fix them and protect your business in advance."
+          },
+          "frequency": {
+            "q": "How often should my site be security-checked?",
+            "a": "We recommend a regular check every few months and after any major update, because threats keep evolving. We will help you set a schedule that suits your business."
+          },
+          "hacked": {
+            "q": "My site was hacked — can you clean it?",
+            "a": "Yes. We remove breaches and malware, restore your site safely, then harden it to prevent a repeat."
+          },
+          "cost": {
+            "q": "How much do cybersecurity services cost?",
+            "a": "It varies with the size of your business and the service you need. Get in touch for an assessment and a tailored quote."
+          },
+          "scope": {
+            "q": "Do you protect apps and networks too, or only websites?",
+            "a": "We protect sites, applications, networks, servers and data — complete cover for your whole technical footprint."
+          },
+          "report": {
+            "q": "Do you provide a report after the scan?",
+            "a": "Yes. We provide a clear report setting out the vulnerabilities, their severity, and the remediation steps in order."
+          },
+          "duration": {
+            "q": "How long does securing my business take?",
+            "a": "It depends on the size of your systems; after the initial assessment we give you a clear plan and timeline."
+          }
+        }
+      },
+      "cta": {
+        "title": "Ready to protect your business?",
+        "lead": "Do not wait for a breach. Get in touch now for a security assessment of your site and systems, and our team will get back to you shortly.",
+        "button": "Request a security assessment"
+      }
+    }
+  }
+}
